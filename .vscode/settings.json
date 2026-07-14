@@ -1,0 +1,9 @@
+{
+  "java.project.sourcePaths": [
+    "student-management-system/src"
+  ],
+  "java.project.outputPath": "student-management-system/bin",
+  "java.project.referencedLibraries": [
+    "student-management-system/lib/**/*.jar"
+  ]
+}
